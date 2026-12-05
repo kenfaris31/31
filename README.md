@@ -1,29 +1,26 @@
 # KENNETH FARIS
+**Oracle Developer** | San Diego, CA  
+GitHub: [github.com/kenfaris31/31](https://github.com)
 
-## TECHNICAL EXPERIENCE
+## SUMMARY
+UCSD AI student targeting Oracle Developer roles, combining database architecture with Python and Java automation.
 
-* **Ticket Troubleshooting:** 4000 AI operational hours
-* **Log Parsing:** Python regular expression scraper
-* **Log Parsing:** Java database menu
-* **Quality Assurance:** Python scraper loads correct modules
-* **Quality Assurance:** Java CLI menu performs every combo
-* **QA:** Oracle database script recreates DBA in multitenant
-
----
-
-## EDUCATION AND CREDENTIALS
-
-* **UCSD AI Certificate** – In Progress
-* **SDSU Oracle Java Python Developer Certificate** – 2025
-* **CCNA CyberOps** – 2021
-
----
+## EXPERIENCE & TECHNICAL HIGHLIGHTS
+* **Academic Execution:** Completed 4 finals and 3 projects in 2 weeks with a 4.00 GPA.
+* **AI-Assisted QA & Debugging:** 4,000+ operational hours troubleshooting, debugging, and validating systems alongside AI partner Gemini.
+* **Oracle Database Engineering:** Authored single-to-multitenant (`CDB`/`PDB`) migration scripts and `PL/SQL` triggers ([`oracle/`](./oracle)).
+* **Java Development:** Built console-driven database applications utilizing `BigDecimal` precision math ([`java/`](./java)).
+* **Python Automation:** Engineered web scrapers using `Beautiful Soup 4` (`bs4`) and log keyword extractors using regular expressions (`re`) ([`python/`](./python)).
 
 ## TECHNICAL SKILLS
+* **Databases:** Oracle (`CDB`/`PDB`), SQL, PL/SQL
+* **Languages & Libraries:** Python, Java, NumPy, Beautiful Soup 4, Regex
+* **Systems & Tools:** Linux, Windows, Git, Bash, Jira, QA Testing, Troubleshooting
 
-* **Databases:** Oracle, SQL
-* **Languages:** Python, Java
-* **Systems:** Linux, Cisco Routing & Switching
+## EDUCATION & CERTIFICATIONS
+* **Technical Aspects of Artificial Intelligence Certificate** *(In Progress — 4.00 GPA)* — UC San Diego Extended Studies  
+  *Completed: Linear Algebra for AI, Probability & Statistics for AI*
+* **Oracle, Java, and Python Developer Certificate** *(2024 – 2025)* 
 
 ---
 
