@@ -20,7 +20,7 @@ UCSD AI student targeting Oracle Developer roles, combining database architectur
 ## EDUCATION & CERTIFICATIONS
 * **Technical Aspects of Artificial Intelligence Certificate** *(In Progress — 4.00 GPA)* — UC San Diego Extended Studies  
   *Completed: Linear Algebra for AI, Probability & Statistics for AI*
-* **Oracle, Java, and Python Developer Certificate** *(2024 – 2025)* 
+* **Oracle, Java, and Python Developer Certificate** *(2025 – 2026)* 
 
 ---
 
