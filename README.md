@@ -1,31 +1,32 @@
 # KENNETH FARIS
 **Oracle Developer** | San Diego, CA  
-GitHub: [github.com/kenfaris31/31](https://github.com)
+LinkedIn [https://www.linkedin.com/in/kenfaris31](https://www.linkedin.com/in/kenfaris31)
 
 ## SUMMARY
-UCSD AI student targeting Oracle Developer roles, combining database architecture with Python and Java automation.
+UCSD AI student for Oracle Developer Team, combining Oracle database architecture with Python and Java automation.
 
 ## EXPERIENCE & TECHNICAL HIGHLIGHTS
-* **Academic Execution:** Completed 4 finals and 3 projects in 2 weeks with a 4.00 GPA.
-* **AI-Assisted QA & Debugging:** 4,000+ operational hours troubleshooting, debugging, and validating systems alongside AI partner Gemini.
-* **Oracle Database Engineering:** Authored single-to-multitenant (`CDB`/`PDB`) migration scripts and `PL/SQL` triggers ([`oracle/`](./oracle)).
-* **Java Development:** Built console-driven database applications utilizing `BigDecimal` precision math ([`java/`](./java)).
-* **Python Automation:** Engineered web scrapers using `Beautiful Soup 4` (`bs4`) and log keyword extractors using regular expressions (`re`) ([`python/`](./python)).
+- **Academic Execution:** 4 finals, 3 projects, 2 weeks, 4.0 GPA.
+- **QA & Troubleshooting:** QA, testing, debugging, and trace troubleshooting using AI.
+- **Python Automation:** Python `bs4` web scraper and `re` word match/extract ([`python/`](./python)).
+- **Java Development:** Java App using `BigDecimal` precision math ([`java/`](./java)).
+- **Oracle Database Engineering:** Oracle single-tenant to multi-tenant (`CDB`/`PDB`) migration scripts ([`oracle/`](./oracle)).
+- **PL/SQL Development:** `PL/SQL` triggers ([`oracle/`](./oracle)).
 
 ## TECHNICAL SKILLS
-* **Databases:** Oracle (`CDB`/`PDB`), SQL, PL/SQL
-* **Languages & Libraries:** Python, Java, NumPy, Beautiful Soup 4, Regex
-* **Systems & Tools:** Linux, Windows, Git, Bash, Jira, QA Testing, Troubleshooting
+- **Languages & Libraries:** Python, Java, SQL, PL/SQL, NumPy, Beautiful Soup 4, Regex
+- **Databases, Systems & Tools:** Oracle `CDB`/`PDB`, Linux, Windows, Git (`gh` CLI), CMD, PowerShell
+- **QA & Operations:** Jira, QA Testing, Troubleshooting
 
-## EDUCATION & CERTIFICATIONS
-* **Technical Aspects of Artificial Intelligence Certificate** *(In Progress — 4.00 GPA)* — UC San Diego Extended Studies  
-  *Completed: Linear Algebra for AI, Probability & Statistics for AI*
-* **Oracle, Java, and Python Developer Certificate** *(2025 – 2026)* 
+## EDUCATION
+- **UCSD Extended Studies** — Technical Aspects of AI Certificate *(In Progress — 2026 - 2028)*  
+  Linear Algebra for AI 110% • Probability & Statistics for AI 105% • GPA 4.0
+- **SDSU Global Campus** — Oracle, Java, Python Developer Certificate *(2025 - 2026)*
 
 ---
 
 ## PRODUCTION CODE REPOSITORIES
 
-* 📁 [Oracle Directory](./oracle) — PL/SQL conversion scripts, triggers, and multi-tenant architectures.
-* 📁 [Java Directory](./java) — Object-oriented systems, command line console configurations, and BigDecimal utilization.
-* 📁 [Python Directory](./python) — Regular expression log scrapers and Beautiful Soup automation tools.
+- 📁 [Oracle Directory](./oracle) — PL/SQL conversion scripts, triggers, and multi-tenant architectures.
+- 📁 [Java Directory](./java) — Object-oriented systems, command line console configurations, and BigDecimal utilization.
+- 📁 [Python Directory](./python) — Regular expression log scrapers and Beautiful Soup automation tools.
